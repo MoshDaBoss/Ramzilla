@@ -1,6 +1,10 @@
 # Ramzilla
 
-A portable x64 Windows 11 desktop pet for Joe Joe’s 21st birthday. Download and run **dist/Ramzilla.exe**. No installer, administrator rights, companion files or online service are required. The executable is unsigned.
+## [⬇ Download Ramzilla.exe for Windows 11 (64-bit)](https://github.com/MoshDaBoss/Ramzilla/raw/refs/heads/main/dist/Ramzilla.exe)
+
+Save the file, then double-click **Ramzilla.exe** in your Downloads folder. Everything is included in one file. No installation or administrator access is needed. Windows may show a warning because the executable is unsigned.
+
+## Joe Joe’s 21st birthday
 
 On the first launch, the birthday toast loops until you left-click Ramzilla. After the smoke clears, click for hearts, double-click for a roar, or drag and release to drop him. Right-click the pet or use its notification-area icon for settings, feeding, sleep, birthday replay and exit. Sound and launch at sign-in start disabled. The volume command cycles through 25%, 50%, 75% and 100%.
 
