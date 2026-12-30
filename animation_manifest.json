@@ -1,0 +1,150 @@
+{
+  "status": "planned assets; reference posters supplied, individual frames not yet produced",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor": "consistent foot baseline; separate effects may extend beyond frame",
+  "format": "RGBA PNG",
+  "mirror_left": true,
+  "animations": {
+    "idle": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": true,
+      "path_pattern": "assets/sprites/idle/{index:02d}.png"
+    },
+    "blink": {
+      "target_frames": 3,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/blink/{index:02d}.png"
+    },
+    "walk": {
+      "target_frames": 6,
+      "fps": 10,
+      "loop": true,
+      "path_pattern": "assets/sprites/walk/{index:02d}.png"
+    },
+    "run": {
+      "target_frames": 6,
+      "fps": 10,
+      "loop": true,
+      "path_pattern": "assets/sprites/run/{index:02d}.png"
+    },
+    "sit": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/sit/{index:02d}.png"
+    },
+    "look": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/look/{index:02d}.png"
+    },
+    "sleep_enter": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/sleep_enter/{index:02d}.png"
+    },
+    "sleep": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": true,
+      "path_pattern": "assets/sprites/sleep/{index:02d}.png"
+    },
+    "wake": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/wake/{index:02d}.png"
+    },
+    "happy": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/happy/{index:02d}.png"
+    },
+    "angry": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/angry/{index:02d}.png"
+    },
+    "curious": {
+      "target_frames": 3,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/curious/{index:02d}.png"
+    },
+    "surprised": {
+      "target_frames": 3,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/surprised/{index:02d}.png"
+    },
+    "roar": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/roar/{index:02d}.png"
+    },
+    "atomic_charge": {
+      "target_frames": 6,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/atomic_charge/{index:02d}.png"
+    },
+    "atomic_breath": {
+      "target_frames": 6,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/atomic_breath/{index:02d}.png"
+    },
+    "eat_ram": {
+      "target_frames": 6,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/eat_ram/{index:02d}.png"
+    },
+    "drag": {
+      "target_frames": 4,
+      "fps": 10,
+      "loop": true,
+      "path_pattern": "assets/sprites/drag/{index:02d}.png"
+    },
+    "fall": {
+      "target_frames": 3,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/fall/{index:02d}.png"
+    },
+    "land": {
+      "target_frames": 3,
+      "fps": 10,
+      "loop": false,
+      "path_pattern": "assets/sprites/land/{index:02d}.png"
+    },
+    "birthday_drunk_21": {
+      "target_frames": 17,
+      "fps": 8,
+      "loop": true,
+      "path_pattern": "assets/sprites/birthday_drunk_21/{index:02d}.png"
+    },
+    "birthday_exit": {
+      "target_frames": 4,
+      "fps": 8,
+      "loop": false,
+      "path_pattern": "assets/sprites/birthday_exit/{index:02d}.png"
+    },
+    "birthday_celebration": {
+      "target_frames": 6,
+      "fps": 8,
+      "loop": false,
+      "path_pattern": "assets/sprites/birthday_celebration/{index:02d}.png"
+    }
+  }
+}
