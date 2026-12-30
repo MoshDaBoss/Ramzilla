@@ -22,7 +22,7 @@ Copy-Item build/Release/Ramzilla.exe dist/
 
 The Windows release workflow runs on push, pull request or manual dispatch. Successful runs upload **Ramzilla-Windows-x64** containing Ramzilla.exe. The built-in `--test` exercises memory thresholds and hysteresis, frame presence, birthday looping and recovery, hit testing, temporary settings round-trip, falling, and layered rendering for every pose.
 
-The two original reference posters and brief are in Ramzilla_Codex_Handoff.zip. The production artwork uses a shared pixel drawing with pose and expression variants. Some frames repeat, including breathing and blink poses. The tumble rotates a birthday pose before the smoke frames. Confetti, extra mugs, speech and the beam are drawn at runtime. The 112 transparent PNGs correspond to the manifest in order. To regenerate the PNGs, indexed color resource and icon, run `node sprites.cjs` with ImageMagick's convert installed. These tools are unnecessary for normal builds. Keep the frame offsets in main.cpp synchronized with manifest changes.
+The two original reference posters and brief are in Ramzilla_assets_and_such.zip. The production artwork uses a shared pixel drawing with pose and expression variants. Some frames repeat, including breathing and blink poses. The tumble rotates a birthday pose before the smoke frames. Confetti, extra mugs, speech and the beam are drawn at runtime. The 112 transparent PNGs correspond to the manifest in order. To regenerate the PNGs, indexed color resource and icon, run `node sprites.cjs` with ImageMagick's convert installed. These tools are unnecessary for normal builds. Keep the frame offsets in main.cpp synchronized with manifest changes.
 
 ## Validation limits
 
